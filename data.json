@@ -1,6 +1,6 @@
 {
   "backend": "github-actions",
-  "updatedAt": "2026-12-06T12:28:36+0000",
+  "updatedAt": "2026-12-06T20:48:15+0000",
   "sources": {
     "BTC-5M": "okx",
     "ETH-1H": "okx",
@@ -18,12 +18,12 @@
     "美元": "exchangerate"
   },
   "prices": {
-    "BTC-5M": 45485.1,
-    "ETH-1H": 1415.04,
-    "SOL-15M": 60.42,
-    "MATIC-30M": 0.061,
-    "DOGE-5M": 0.0474,
-    "XRP-5M": 0.7578,
+    "BTC-5M": 46713.2,
+    "ETH-1H": 1452.63,
+    "SOL-15M": 62.1,
+    "MATIC-30M": 0.06254,
+    "DOGE-5M": 0.04935,
+    "XRP-5M": 0.78,
     "英伟达[NVIDIA]": 138.81,
     "特斯拉[TSLA]": 410.65,
     "长鑫科技": 58.3,
